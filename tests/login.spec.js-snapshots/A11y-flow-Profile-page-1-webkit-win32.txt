@@ -1,0 +1,18 @@
+[
+  {
+    "rule": "button-name",
+    "targets": [
+      [
+        ".PasswordEyeBtn"
+      ]
+    ]
+  },
+  {
+    "rule": "html-has-lang",
+    "targets": [
+      [
+        "html"
+      ]
+    ]
+  }
+]

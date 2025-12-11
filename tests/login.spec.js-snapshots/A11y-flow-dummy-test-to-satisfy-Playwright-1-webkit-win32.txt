@@ -1,0 +1,38 @@
+[
+  {
+    "rule": "button-name",
+    "targets": [
+      [
+        ".PasswordEyeBtn"
+      ],
+      [
+        ".modalCloseIcon > button"
+      ]
+    ]
+  },
+  {
+    "rule": "html-has-lang",
+    "targets": [
+      [
+        "html"
+      ]
+    ]
+  },
+  {
+    "rule": "label",
+    "targets": [
+      [
+        "div:nth-child(1) > .otp-input[min=\"0\"][max=\"9\"]"
+      ],
+      [
+        "div:nth-child(2) > .otp-input[min=\"0\"][max=\"9\"]"
+      ],
+      [
+        "div:nth-child(3) > .otp-input[min=\"0\"][max=\"9\"]"
+      ],
+      [
+        "div:nth-child(4) > .otp-input[min=\"0\"][max=\"9\"]"
+      ]
+    ]
+  }
+]
